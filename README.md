@@ -30,10 +30,5 @@ Prerequisites
 jupyter notebook "Netflix Data Analysis Project.ipynb"
 ```
 
-## How to Use
-
-1. Open the notebook in Jupyter.
-2. Run cells in order. The dataset(s) should be loaded from the paths defined in the notebook — update those paths if your files are stored elsewhere.
-3. Follow analysis sections and modify visualizations or filters for your questions.
 
 
