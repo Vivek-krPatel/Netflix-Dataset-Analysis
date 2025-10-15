@@ -5,7 +5,7 @@ A small exploratory data analysis (EDA) project for Netflix dataset(s) using a J
 ## Contents
 
 - `Netflix Data Analysis Project.ipynb` — primary Jupyter Notebook with data loading, cleaning, analysis, visualizations, and notes.
-- `README.md` — this file.
+- `README.md` — Read me File
 
 ## Project Overview
 
